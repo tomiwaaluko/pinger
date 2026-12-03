@@ -755,6 +755,10 @@
     "8319655": {
       "title": "Software Engineer, Ad Signals",
       "firstSeenAt": "2026-10-24T19:23:55.937Z"
+    },
+    "8415139": {
+      "title": "Full-Stack Software Engineer, Signals",
+      "firstSeenAt": "2026-12-03T14:36:11.392Z"
     }
   },
   "okta": {},
@@ -920,7 +924,12 @@
       "firstSeenAt": "2026-09-18T16:05:01.831Z"
     }
   },
-  "stripe": {},
+  "stripe": {
+    "7277110": {
+      "title": "Software Engineer, Bridge",
+      "firstSeenAt": "2026-12-03T14:36:12.512Z"
+    }
+  },
   "torq": {},
   "virtru": {},
   "wizinc": {},
