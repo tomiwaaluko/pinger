@@ -723,6 +723,10 @@
     "6521585003": {
       "title": "Software Engineer, Hippocampus ",
       "firstSeenAt": "2026-10-27T17:44:26.076Z"
+    },
+    "6584996003": {
+      "title": "Software Engineer, Infrastructure",
+      "firstSeenAt": "2026-12-12T05:16:43.816Z"
     }
   },
   "pagerduty": {},
@@ -911,6 +915,10 @@
     "8395051": {
       "title": "Software Engineer, Data Tooling",
       "firstSeenAt": "2026-11-23T23:28:52.308Z"
+    },
+    "8402973": {
+      "title": "Software Engineer, Identity and Access Management",
+      "firstSeenAt": "2026-12-12T05:16:44.926Z"
     }
   },
   "samsara": {},
